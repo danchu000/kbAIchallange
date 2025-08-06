@@ -1,0 +1,11 @@
+streamlit
+pandas
+altair
+pydeck
+folium
+streamlit-folium
+pillow
+matplotlib
+scikit-learn
+joblib
+pytorch-tabnet
